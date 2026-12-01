@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-projects",
           title: "Projects",
-          description: "Current and selected research projects.",
+          description: "Current and selected research projects across generative AI, unlearning, efficient reasoning, and representation learning.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
