@@ -1,7 +1,7 @@
 # =============================================================================
 # Detailed web CV for Arani Roy.
-# Primary source: Resume_Roy_Arani_September_2026.pdf
-# Additional public-source details: LinkedIn profile and public patent records.
+# Primary source: Resume_Arani_Roy_Dec_2026.pdf
+# Languages and patent details are retained from prior user-provided website updates.
 # =============================================================================
 
 - title: General Information
@@ -20,16 +20,6 @@
     - name: Languages
       value: English (proficient), Bengali (native), Hindi
 
-- title: Research Interests
-  type: list
-  contents:
-    - Controllable and geometry-aware generative models.
-    - Machine unlearning and model editing across diffusion models and language models.
-    - Efficient generative AI, diffusion-model compression, and efficient reasoning.
-    - Backpropagation-free and local learning.
-    - Multimodal foundation models, representation geometry, and model- and task-aware data curation.
-    - Trustworthy machine learning.
-
 - title: Education
   type: time_table
   contents:
@@ -41,49 +31,16 @@
         - "GPA: 3.8/4.0"
         - "Advisor: Prof. Kaushik Roy"
     - title: B.E. in Electronics and Telecommunication Engineering
-      institution: Jadavpur University
-      location: Kolkata, India
+      institution: Jadavpur University, India
       year: 2014 — 2018
       description:
         - "GPA: 9.35/10.0"
 
-- title: Experience
-  type: time_table
+- title: Research Summary
+  type: list
   contents:
-    - title: Graduate Research Assistant / Fellow
-      institution: C-BRIC / NRL Lab, Purdue University
-      location: West Lafayette, IN
-      year: Aug 2021 — Present
-      description:
-        - Developed HEART, a training-free geometry-aware framework for controllable diffusion generation using hyperspherical text-representation geometry and Kent-representation traversal; published at NeurIPS 2026.
-        - Developed CURE, a fast training-free concept-unlearning framework using closed-form cross-attention weight editing with orthogonal projection and spectral representation geometry; published at NeurIPS 2025 as a Spotlight.
-        - Developed SlimDiff, an activation-guided, timestep-aware diffusion compression framework using operator-aware low-rank decomposition; achieved 35% faster inference and approximately 100M parameter reduction while preserving generation quality.
-        - Developed backpropagation-free local-learning methods combining Direct Feedback Alignment with structured low-rank geometry; work appeared at CVPRW 2025 and WACV 2026, where it was presented as an Oral and received the Best Student Paper – Algorithms Award.
-        - Developed hardware-algorithm co-design methods for efficient neural networks, demonstrating approximately 3.5× energy savings and 1.3× speedup while maintaining model accuracy; published at ISCAS 2025.
-      linkitems:
-        - linkname: Projects
-          link: /projects/
-        - linkname: Publications
-          link: /publications/
-    - title: Compute-in-Flash Research Intern
-      institution: Texas Instruments · Kilby Labs
-      location: Dallas, TX
-      year: May 2023 — Aug 2023
-      description:
-        - Prototyped a digital compute-in-flash architecture for neural-network matrix-vector workloads and ported a 65 nm design to 28 nm flash, analyzing energy-throughput trade-offs.
-    - title: Associate Staff Engineer
-      institution: Samsung Semiconductor India R&D
-      location: Bengaluru, India
-      year: Jul 2018 — Jul 2021
-      description:
-        - Led library-design projects across 4 nm–130 nm technology nodes and automated design flows for approximately 2× faster turnaround.
-        - Designed PPA-optimized sequential circuits resulting in three patents and the Samsung President's Award.
-    - title: Student Trainee
-      institution: Samsung Electronics
-      location: Bengaluru, India
-      year: May 2017 — Jul 2017
-      description:
-        - Developed a synthesizable memory compiler with an RTL-to-GDS flow, resulting in the Best Intern Project award.
+    - Ph.D. researcher working on generative AI across multimodal and language models, including diffusion models, diffusion language models, LLMs, and vision-language models; representation learning and geometry; model unlearning; efficient reasoning; and efficient deep learning.
+    - Research develops training- and inference-time methods for understanding, controlling, editing, and accelerating foundation models, spanning geometry-aware model editing, efficient reasoning, model compression, backpropagation-free learning, and compression-aware training.
 
 - title: Selected Publications
   type: time_table
@@ -95,6 +52,9 @@
       linkitems:
         - linkname: Paper
           link: https://arxiv.org/abs/2605.07973
+    - title: "What, Where, and How: Understanding and Unlearning Visual Features in Diffusion Models"
+      institution: "A. Roy, K. Roy · Under Review"
+      year: "2026"
     - title: "CURE: Concept Unlearning via Orthogonal Representation Editing in Diffusion Models"
       url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/769736dfbf6a1f64b4d2ab5c82c3d5e2-Abstract-Conference.html
       institution: "A. Roy*, S.D. Biswas*, K. Roy · NeurIPS 2025 · Spotlight"
@@ -104,14 +64,14 @@
           link: https://proceedings.neurips.cc/paper_files/paper/2025/hash/769736dfbf6a1f64b4d2ab5c82c3d5e2-Abstract-Conference.html
     - title: "Feedback Alignment Meets Low-Rank Manifolds: A Structured Recipe for Local Learning"
       url: https://openaccess.thecvf.com/content/WACV2026/html/Roy_Feedback_Alignment_Meets_Low-Rank_Manifolds_A_Structured_Recipe_for_Local_WACV_2026_paper.html
-      institution: "A. Roy, M.P.E. Apolinario, S.D. Biswas, K. Roy · WACV 2026 · Oral · Best Student Paper – Algorithms"
+      institution: "A. Roy, M.P.E. Apolinario, S.D. Biswas, K. Roy · WACV 2026 · Oral · Best Student Paper – Algorithms · CVPRW 2025"
       year: "2026"
       linkitems:
         - linkname: Paper
           link: https://openaccess.thecvf.com/content/WACV2026/html/Roy_Feedback_Alignment_Meets_Low-Rank_Manifolds_A_Structured_Recipe_for_Local_WACV_2026_paper.html
     - title: "SlimDiff: Training-Free, Activation-Guided Slimming of Diffusion Models"
       url: https://arxiv.org/abs/2509.21498
-      institution: "A. Roy*, S.D. Biswas*, K. Roy · Under Review"
+      institution: "A. Roy, S.D. Biswas, K. Roy · Under Review"
       year: "2025"
       linkitems:
         - linkname: Paper
@@ -147,46 +107,91 @@
     - title: "* Equal contribution."
       year: ""
 
-- title: Honors & Awards
+- title: Research Experience
   type: time_table
   contents:
-    - title: Best Student Paper Award — Algorithms
-      url: https://www.youtube.com/watch?v=AiPd9G0ItiA&t=1131s
-      institution: IEEE/CVF WACV
+    - title: Graduate Research Assistant / Fellow
+      institution: C-BRIC / NRL Lab, Purdue University
+      location: West Lafayette, IN
+      year: Aug 2021 — Present
+    - title: "HEART: Geometry-Aware Controllable Diffusion Generation"
+      institution: C-BRIC / NRL Lab, Purdue University
       year: "2026"
       description:
-        - Awarded for "Feedback Alignment Meets Low-Rank Manifolds: A Structured Recipe for Local Learning"; paper presented as an Oral at WACV 2026.
-    - title: Bilsland Dissertation Fellowship
-      url: https://engineering.purdue.edu/Engr/People/Awards/Graduate/Fellowships/ptRecipientListing?group_id=241347
-      institution: Purdue University
+        - Developed a training-free, geometry-aware diffusion control method using hyperspherical Kent-representation traversal.
+        - Enabled precise subject and attribute edits across UNet and DiT models with strong scene preservation.
+        - Achieved the best BG-/FG-LPIPS trade-off and lowest application overhead among compared methods. Published at NeurIPS 2026.
+    - title: "What, Where, and How: Visual Feature Unlearning in Diffusion Models"
+      institution: C-BRIC / NRL Lab, Purdue University
       year: "2026"
       description:
-        - Fellowship awarded for Fall 2026.
-    - title: NeurIPS Spotlight
-      institution: NeurIPS
-      year: "2025"
+        - Characterized the geometry, transferability, and semantic entanglement of fine-grained visual features across text representations, attention layers, and denoising timesteps.
+        - First work to develop a training-free, closed-form feature-unlearning framework that selectively removes visual attributes while preserving parent concepts and unrelated features across UNet and DiT architectures — T2I and T2V.
+        - Achieved competitive feature removal with strong semantic and background preservation, with edits requiring under 30 seconds. Under Review.
+    - title: "CURE: Training-Free Concept Unlearning in Diffusion Models"
+      institution: C-BRIC / NRL Lab, Purdue University
+      year: 2024 — 2025
       description:
-        - "CURE: Concept Unlearning via Orthogonal Representation Editing in Diffusion Models."
-    - title: Frederick N. Andrews Fellowship
-      url: https://engineering.purdue.edu/Engr/People/Awards/Graduate/ptRecipientListing?group_id=241602
-      institution: Purdue University
-      year: "2021"
+        - Developed a fast, training-free concept-unlearning framework using closed-form cross-attention weight editing, orthogonal projection, and spectral representation geometry.
+        - Improved concept erasure by up to 16% while preserving image quality and adversarial robustness. Published at NeurIPS 2025 (Spotlight).
+    - title: "SlimDiff: Training-Free Diffusion Model Compression"
+      institution: C-BRIC / NRL Lab, Purdue University
+      year: 2024 — 2025
       description:
-        - Awarded in 2021.
-    - title: Samsung President's Award
+        - Developed an activation-guided, timestep-aware diffusion compression framework using operator-aware low-rank decomposition.
+        - Achieved 35% faster inference and approximately 100M parameter reduction while preserving generation quality.
+        - Designed SlimSet, a 500-sample calibration set, and spectral influence criteria for activation–weight and timestep-aware profiling, reducing calibration cost by 98%.
+    - title: Backpropagation-Free Learning via Structured Low-Rank Geometry
+      institution: C-BRIC / NRL Lab, Purdue University
+      year: 2023 — 2025
+      description:
+        - Developed a backpropagation-free local-learning framework combining Direct Feedback Alignment with low-rank manifold constraints.
+        - Used orthogonality-preserving updates on low-rank manifolds to improve representation alignment and achieve performance competitive with backpropagation while maintaining low inference overhead.
+        - Scaled to 32-layer ResNets and ImageNet-scale settings. Published at CVPRW 2025 and WACV 2026 (Oral), receiving the Best Student Paper – Algorithms Award.
+    - title: Hardware-Algorithm Co-design for Efficient Neural Networks
+      institution: C-BRIC / NRL Lab, Purdue University
+      year: 2022 — 2023
+      description:
+        - Developed a non-uniform, approximate-multiplier-aware quantization framework co-optimized with the target accelerator architecture.
+        - Achieved 3.5× energy savings and 1.3× speedup while maintaining model accuracy. Published at ISCAS 2025.
+
+- title: Ongoing Projects
+  type: time_table
+  contents:
+    - title: Procedural Knowledge Unlearning in Large Language Models
+      year: Expected Jan 2027
+      description:
+        - Studying how procedural knowledge is represented separately from conceptual knowledge in LLMs, with the goal of selectively unlearning how to perform a task while preserving knowledge of what the underlying concept is.
+    - title: Semantic Reconstruction and Parallel Reasoning in Diffusion Language Models
+      year: Expected Dec 2026
+      description:
+        - Developing a position-relaxed reconstruction objective for masked diffusion language models to improve deep-mask semantic reconstruction and enable more effective parallel decoding on language and reasoning tasks.
+    - title: Representation-Aware Continual Learning in Vision-Language Models
+      year: Expected Jan 2027
+      description:
+        - Studying whether newly learned tasks are memorized or generalized in vision-language representation spaces, how constraining either behavior affects continual learning, and whether representation-space structure can improve adaptation while reducing catastrophic forgetting.
+
+- title: Industry Experience
+  type: time_table
+  contents:
+    - title: Compute-in-Flash Research Intern
+      institution: Texas Instruments
+      location: Dallas, TX
+      year: May 2023 — Aug 2023
+      description:
+        - Prototyped a digital compute-in-flash architecture for neural-network matrix-vector workloads and ported a 65 nm design to 28 nm flash, analyzing energy-throughput trade-offs.
+    - title: Associate Staff Engineer
       institution: Samsung Semiconductor India R&D
-      year: ""
+      location: Bengaluru, India
+      year: Jul 2018 — Jul 2021
       description:
-        - Recognition for innovation in 4 nm / 5 nm circuit design.
-    - title: Samsung Best Intern Project Award
+        - Led library-design projects across 4 nm–130 nm nodes, automating design flows for approximately 2× faster turnaround. Designed PPA-optimized sequential circuits resulting in three patents and the Samsung President's Award.
+    - title: Student Trainee
       institution: Samsung Electronics
-      year: "2017"
-    - title: Best Paper — User Design Track
-      institution: 33rd International Conference on VLSI Design & Embedded Systems
-      year: ""
-    - title: Sanghamitra Gold Medal
-      institution: Jadavpur University
-      year: ""
+      location: Bengaluru, India
+      year: May 2017 — Jul 2017
+      description:
+        - Developed a synthesizable memory compiler with an RTL-to-GDS flow resulting in Best Intern Project award.
 
 - title: Patents / Intellectual Property
   type: time_table
@@ -195,26 +200,51 @@
       url: https://patents.justia.com/patent/11569799
       institution: "Samsung Electronics · Indian application IN 202041052095 · U.S. Patent 11,569,799"
       year: "Filed Nov 2020"
-      description:
-        - Area- and power-efficient reset-function modification to a TSPC NAND-based flip-flop; the LinkedIn patent description reports approximately 15% power reduction and 10% area reduction relative to the referenced NAND-based architecture.
     - title: "Performance-optimized flip-flop with negative setup time"
       url: https://patents.justia.com/patent/11362648
       institution: "Samsung Electronics · Indian application IN 201941051311 · U.S. Patent 11,362,648"
       year: "Filed Dec 2019"
-      description:
-        - U.S. grant title: "Pre-discharging based flip-flop with a negative setup time."
     - title: "A TSPC edge-triggered pre-charge based flip-flop"
       url: https://patents.google.com/patent/US20210173006A1
       institution: "Samsung Electronics · Indian application IN 201941051135 · U.S. Patent 11,366,161"
       year: "Filed Dec 2019"
-      description:
-        - True Single Phase Clock pre-charge based flip-flop architecture for faster data arrival and optimized sequential-cell operation.
 
-- title: Technical Strengths
+- title: Honors & Awards
+  type: time_table
+  contents:
+    - title: Best Student Paper – Algorithms
+      url: https://www.youtube.com/watch?v=AiPd9G0ItiA&t=1131s
+      institution: WACV 2026
+      year: "2026"
+      description:
+        - Oral Presentation, WACV 2026.
+    - title: Spotlight Paper
+      institution: NeurIPS 2025
+      year: "2025"
+    - title: Bilsland Dissertation Fellowship
+      url: https://engineering.purdue.edu/Engr/People/Awards/Graduate/Fellowships/ptRecipientListing?group_id=241347
+      institution: Purdue University
+      year: "2026"
+    - title: Frederick N. Andrews Fellowship
+      url: https://engineering.purdue.edu/Engr/People/Awards/Graduate/ptRecipientListing?group_id=241602
+      institution: Purdue University
+      year: "2021"
+    - title: Samsung President's Award
+      institution: Samsung Semiconductor India R&D
+      description:
+        - Innovation in 4 nm / 5 nm circuit design.
+    - title: Samsung Best Intern Project Award
+      institution: Samsung Electronics
+    - title: Best Paper – User Design Track
+      institution: 33rd International Conference on VLSI Design & Embedded Systems
+    - title: Sanghamitra Gold Medal
+      institution: Jadavpur University
+
+- title: Technical Skills
   type: map
   contents:
     - name: Research
-      value: Diffusion Models, Diffusion Language Models, Large Language Models, Multimodal Foundation Models, Model Editing and Unlearning, Representation Geometry, Model Compression, Efficient Reasoning, Backpropagation-Free Learning, Trustworthy ML
+      value: Diffusion Models, Large Language Models, Multimodal Foundation Models, Model Editing and Unlearning, Representation Geometry, Model Compression, Efficient Deep Learning
     - name: ML / AI
       value: PyTorch, Hugging Face Transformers, Diffusers, CUDA, NumPy, Scikit-learn
     - name: Programming
@@ -225,4 +255,4 @@
 - title: Academic Service
   type: list
   contents:
-    - "Reviewer Service: NeurIPS 2026, ICML 2026, ECCV 2026, CVPR 2026, ICLR 2026, NeurIPS 2025, ICLR 2025, WACV 2026, ICCV 2025."
+    - "Reviewer Service: ICLR 2027, ARR 2026, NeurIPS 2026, ICML 2026, ECCV 2026, CVPR 2026, ICLR 2026, NeurIPS 2025, ICLR 2025, WACV 2026, ICCV 2025."
