@@ -316,6 +316,10 @@ filtered_bibtex_keywords:
     slides,
     supp,
     video,
+    homepage,
+    summary,
+    visual_class,
+    visual_label,
     website,
   ]
 
