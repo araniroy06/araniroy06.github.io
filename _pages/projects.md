@@ -2,7 +2,7 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: Current and selected research projects.
+description: Current and selected research projects across generative AI, unlearning, efficient reasoning, and representation learning.
 nav: true
 ---
 
