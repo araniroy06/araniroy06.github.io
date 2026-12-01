@@ -7,7 +7,7 @@ nav: true
 ---
 
 <div class="projects-intro">
-My research spans controllable and geometry-aware generative models, machine unlearning, efficient generative AI and reasoning, and backpropagation-free learning.
+My research spans controllable and geometry-aware generative models, machine unlearning, efficient generative AI and reasoning, representation learning, and backpropagation-free learning.
 </div>
 
 <h2 class="projects-section-title">Current Projects</h2>
@@ -15,38 +15,38 @@ My research spans controllable and geometry-aware generative models, machine unl
 <div class="research-project-grid">
 
 <div class="research-project-card">
-<div class="project-kicker">Diffusion · Unlearning · Geometry</div>
-<h3>ARC — Aligned Riemannian Concept Erasure</h3>
-<p>Geometry-aware concept and feature unlearning for diffusion models. I model text representations on a hyperspherical manifold and study geodesic projection operators for localized, training-free removal while preserving neighboring semantics.</p>
-<div class="project-status">In progress</div>
+<div class="project-kicker">LLMs · Unlearning · Procedural Knowledge</div>
+<h3>Procedural Knowledge Unlearning in Large Language Models</h3>
+<p>Studying how procedural knowledge is represented separately from conceptual knowledge in LLMs, with the goal of selectively unlearning <em>how to perform a task</em> while preserving knowledge of <em>what the underlying concept is</em>.</p>
+<div class="project-status">Expected Jan 2027</div>
 </div>
 
 <div class="research-project-card">
-<div class="project-kicker">LLMs · Representation Analysis · Unlearning</div>
-<h3>Feature and Concept Unlearning in LLMs</h3>
-<p>Analyzing where semantic features, concepts, and task-specific knowledge emerge and disentangle across transformer layers, with the goal of enabling localized and sequential unlearning without disrupting unrelated capabilities.</p>
-<div class="project-status">In progress</div>
+<div class="project-kicker">Diffusion LMs · Reasoning · Parallel Decoding</div>
+<h3>Semantic Reconstruction & Parallel Reasoning in Diffusion Language Models</h3>
+<p>Developing a position-relaxed reconstruction objective for masked diffusion language models to improve deep-mask semantic reconstruction and enable more effective parallel decoding on language and reasoning tasks.</p>
+<div class="project-status">Expected Dec 2026</div>
 </div>
 
 <div class="research-project-card">
-<div class="project-kicker">Diffusion LMs · Reasoning · Decoding</div>
-<h3>Semantic Reconstruction & Parallel Reasoning</h3>
-<p>Developing position-relaxed reconstruction objectives for masked diffusion language models to improve deep-mask semantic reconstruction and make parallel decoding more effective on language and reasoning tasks.</p>
-<div class="project-status">In progress</div>
-</div>
-
-<div class="research-project-card">
-<div class="project-kicker">Multimodal · Data Curation · Alignment</div>
-<h3>Model- and Task-Aware Data Curation</h3>
-<p>Selecting data jointly with respect to the target model, task, dataset composition, and modality gap to improve cross-modal alignment, coverage, and data efficiency.</p>
-<div class="project-status">In progress</div>
+<div class="project-kicker">VLMs · Continual Learning · Representations</div>
+<h3>Representation-Aware Continual Learning in Vision-Language Models</h3>
+<p>Studying whether newly learned tasks are memorized or generalized in vision-language representation spaces, how constraining either behavior affects continual learning, and whether representation-space structure can improve adaptation while reducing catastrophic forgetting.</p>
+<div class="project-status">Expected Jan 2027</div>
 </div>
 
 </div>
 
-<h2 class="projects-section-title">Selected Published Projects</h2>
+<h2 class="projects-section-title">Selected Research Projects</h2>
 
 <div class="research-project-grid">
+
+<div class="research-project-card">
+<div class="project-kicker">Feature Unlearning · Diffusion · Under Review</div>
+<h3>What, Where, and How — Visual Feature Unlearning</h3>
+<p>Characterizing the geometry, transferability, and semantic entanglement of fine-grained visual features across text representations, attention layers, and denoising timesteps, and developing a training-free closed-form framework for selectively removing visual attributes while preserving parent concepts and unrelated features across T2I and T2V architectures.</p>
+<div class="project-status">Under Review</div>
+</div>
 
 <div class="research-project-card">
 <div class="project-kicker">Controllable Generation · NeurIPS 2026</div>
