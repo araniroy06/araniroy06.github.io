@@ -10,13 +10,13 @@ contact_note: >
   Email is the most reliable way to reach me.
 description: >
   Arani Roy is a Ph.D. researcher in Electrical and Computer Engineering at Purdue University,
-  working on generative AI, diffusion models, machine unlearning, model editing,
-  representation geometry, efficient reasoning, model compression, data curation,
-  and backpropagation-free learning.
+  working on generative AI across diffusion models, diffusion language models, large language models,
+  and vision-language models, with research spanning representation learning and geometry, machine unlearning,
+  model editing, efficient reasoning, model compression, continual learning, and backpropagation-free learning.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with
   <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a>.
-keywords: Arani Roy, Arani Roy Purdue, Purdue ECE, Purdue University, diffusion models, diffusion language models, large language models, multimodal foundation models, generative AI, machine unlearning, model editing, representation geometry, model compression, efficient reasoning, data curation, backpropagation-free learning, trustworthy ML
+keywords: Arani Roy, Arani Roy Purdue, Purdue ECE, Purdue University, diffusion models, diffusion language models, large language models, vision-language models, multimodal foundation models, generative AI, machine unlearning, model editing, representation learning, representation geometry, model compression, efficient reasoning, continual learning, backpropagation-free learning, trustworthy ML
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ✦
 
