@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-projects",
           title: "Projects",
-          description: "Current and selected research projects.",
+          description: "Current and selected research projects across generative AI, unlearning, efficient reasoning, and representation learning.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -73,6 +73,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-pleased-to-share-that-our-paper-heart-hyperspherical-embedding-alignment-via-kent-representation-traversal-in-diffusion-models-on-training-free-quick-fine-grained-subject-and-attribute-control-in-diffusion-models-was-accepted-to-neurips-2026",
           title: 'Pleased to share that our paper, HEART: Hyperspherical Embedding Alignment via Kent-Representation Traversal...',
+          description: "",
+          section: "News",},{id: "news-our-work-on-controllable-and-trustworthy-generative-ai-was-featured-by-purdue-ece-purdue-researchers-teach-ai-to-forget-and-behave",
+          title: 'Our work on controllable and trustworthy generative AI was featured by Purdue ECE:...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
