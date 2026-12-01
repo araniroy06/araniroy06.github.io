@@ -28,13 +28,13 @@ latest_posts:
 
 I am a Ph.D. researcher in **Electrical and Computer Engineering at Purdue University**, advised by [Prof. Kaushik Roy](https://engineering.purdue.edu/NRL/people/kaushik-roy){:target="_blank"}.
 
-My research spans **generative AI across multimodal and language models**, including diffusion models, diffusion language models, and large language models. I work on **representation geometry, model unlearning, efficient reasoning, and efficient deep learning**, with a focus on developing **training-free and geometry-aware methods** for controlling, analyzing, compressing, and selectively modifying foundation models.
+My research spans **generative AI across multimodal and language models**, including diffusion models, diffusion language models, and large language models. I work on **representation geometry, model unlearning, controllable generation, efficient reasoning, and efficient deep learning**, with a focus on developing both **training-based and training-free methods** for controlling, adapting, analyzing, compressing, and selectively modifying foundation models.
 
 My current work spans four closely connected directions:
 
-1. **Controllable and geometry-aware generative models** — understanding representation geometry for precise, training-free control across diffusion and foundation models.
-2. **Machine unlearning and model editing** — selectively modifying concepts, features, and knowledge in diffusion models and language models while preserving unrelated capabilities.
-3. **Efficient generative AI and reasoning** — compression and acceleration of diffusion models, efficient reasoning in diffusion language models, and model-aware data selection.
-4. **Efficient learning beyond backpropagation** — scalable local-learning and hardware-aware methods for reducing training and inference cost.
+1. **Controllable and geometry-aware generative models** — developing both training-based and training-free approaches for precise control of diffusion and foundation models, guided by the structure and geometry of their learned representations.
+2. **Machine unlearning and model editing** — selectively modifying or removing concepts, features, and knowledge in diffusion models and language models while preserving neighboring and unrelated capabilities.
+3. **Efficient generative AI and reasoning** — compression and acceleration of diffusion models, efficient training and inference, parallel reasoning in diffusion language models, and model- and task-aware data selection.
+4. **Efficient learning beyond conventional backpropagation** — developing scalable local-learning, backpropagation-free, low-rank, and hardware-aware methods for reducing the computational cost of training and inference.
 
-A recurring theme across these projects is to understand **where knowledge lives, how it is geometrically organized, and how it can be changed efficiently without disrupting unrelated capabilities**.
+A recurring theme across these projects is to understand **how knowledge is learned, where it is represented, how it is geometrically organized, and how it can be efficiently controlled or modified without disrupting unrelated capabilities**.
