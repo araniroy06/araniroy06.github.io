@@ -26,6 +26,8 @@ latest_posts:
   enabled: false
 ---
 
+**I’m currently looking for full-time research opportunities and research internships in Generative AI / Machine Learning.**
+
 I am a Ph.D. researcher in **Electrical and Computer Engineering at Purdue University**, advised by [Prof. Kaushik Roy](https://engineering.purdue.edu/NRL/people/kaushik-roy){:target="_blank"}.
 
 My research spans **generative AI across multimodal and language models**, including diffusion models, diffusion language models, large language models, and vision-language models. I work on **representation learning and geometry, model unlearning, controllable generation, efficient reasoning, and efficient deep learning**, developing both **training- and inference-time methods** for understanding, controlling, editing, adapting, compressing, and accelerating foundation models.
