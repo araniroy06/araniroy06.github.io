@@ -86,135 +86,104 @@ article > .clearfix {
 }
 
 /* Homepage opportunity announcement */
-.opportunity-banner {
+.opportunity-strip {
   display: flex;
-  align-items: flex-start;
-  gap: 0.9rem;
-  margin: 0 0 1.45rem;
-  padding: 1rem 1.1rem;
-  border: 1px solid #ddd1ff;
-  border-radius: 0.9rem;
-  background: #f5f0ff;
-  box-shadow: 0 8px 22px rgba(124, 58, 237, 0.07);
-}
-
-.opportunity-icon {
-  display: flex;
-  flex: 0 0 2rem;
   align-items: center;
-  justify-content: center;
-  width: 2rem;
-  height: 2rem;
-  margin-top: 0.05rem;
-  border-radius: 999px;
-  background: #e9ddff;
-  color: #6d28d9;
-  font-size: 0.86rem;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+  margin: 0 0 1.6rem;
+  padding: 0.95rem 1rem;
+  border-top: 1px solid #b9cbe0;
+  border-bottom: 1px solid #b9cbe0;
+  background: #eef5fb;
 }
 
-.opportunity-copy {
+.opportunity-message {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
   min-width: 0;
+  color: #172033;
+  font-size: 1rem;
+  line-height: 1.45;
 }
 
-.opportunity-title {
-  margin-bottom: 0.2rem;
-  color: #5b21b6;
-  font-size: 0.98rem;
-  font-weight: 700;
-  line-height: 1.35;
+.opportunity-dot {
+  flex: 0 0 0.7rem;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 999px;
+  background: #b9ddd3;
 }
 
-.opportunity-text {
-  color: #4c3d67;
-  font-size: 0.91rem;
-  line-height: 1.52;
+.opportunity-resume {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 0.45rem;
+  border-radius: 0.45rem;
+  padding: 0.62rem 0.9rem;
+  background: #24476d;
+  color: #ffffff !important;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none !important;
+  transition:
+    transform 0.15s ease,
+    background 0.15s ease;
+}
+
+.opportunity-resume:hover {
+  background: #1d3b5c;
+  transform: translateY(-1px);
 }
 
 html[data-theme="dark"] {
-  .opportunity-banner {
-    border-color: rgba(167, 139, 250, 0.34);
-    background: rgba(124, 58, 237, 0.12);
-    box-shadow: none;
+  .opportunity-strip {
+    border-color: rgba(148, 163, 184, 0.42);
+    background: rgba(51, 65, 85, 0.34);
   }
 
-  .opportunity-icon {
-    background: rgba(167, 139, 250, 0.18);
-    color: #c4b5fd;
-  }
-
-  .opportunity-title {
-    color: #c4b5fd;
-  }
-
-  .opportunity-text {
+  .opportunity-message {
     color: var(--global-text-color);
+  }
+
+  .opportunity-dot {
+    background: #86c7b7;
+  }
+
+  .opportunity-resume {
+    background: #315a86;
+  }
+
+  .opportunity-resume:hover {
+    background: #3a6797;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .opportunity-strip {
+    align-items: flex-start;
+  }
+
+  .opportunity-message {
+    font-size: 0.94rem;
   }
 }
 
 @media (max-width: 575.98px) {
-  .opportunity-banner {
-    gap: 0.75rem;
+  .opportunity-strip {
+    flex-direction: column;
+    align-items: stretch;
     padding: 0.9rem;
   }
 
-  .opportunity-title {
-    font-size: 0.94rem;
-  }
-
-  .opportunity-text {
-    font-size: 0.87rem;
+  .opportunity-resume {
+    align-self: flex-start;
   }
 }
-
-.news {
-  table {
-    margin-bottom: 1.5rem;
-
-    th {
-      color: var(--global-text-color-light);
-      font-weight: 500;
-      white-space: nowrap;
-    }
-
-    td {
-      padding-left: 0.8rem;
-    }
-  }
-}
-
-.publications {
-  ol.bibliography li {
-    margin-bottom: 1.35rem;
-  }
-
-  .title {
-    line-height: 1.35;
-  }
-
-  .links a.btn {
-    border-radius: 9999px;
-    font-size: 0.8rem;
-  }
-}
-
-hr {
-  margin-top: 1.8rem;
-  margin-bottom: 1.6rem;
-}
-
-@media (max-width: 575.98px) {
-  .profile.float-right,
-  .profile.float-left {
-    float: none !important;
-    margin: 0 auto 1.5rem auto;
-    max-width: 280px;
-  }
-
-  .profile .more-info {
-    text-align: center;
-  }
-}
-
 
 /* Detailed CV */
 .cv {
