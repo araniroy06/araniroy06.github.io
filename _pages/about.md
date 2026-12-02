@@ -26,6 +26,7 @@ latest_posts:
   enabled: false
 ---
 
+<!-- opportunity banner -->
 <div class="opportunity-strip">
   <div class="opportunity-message">
     <span class="opportunity-dot" aria-hidden="true"></span>
