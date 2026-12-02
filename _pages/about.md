@@ -26,7 +26,13 @@ latest_posts:
   enabled: false
 ---
 
-**I’m currently looking for full-time research opportunities and research internships in Generative AI / Machine Learning.**
+<div class="opportunity-banner">
+  <div class="opportunity-icon" aria-hidden="true"><i class="fa-solid fa-briefcase"></i></div>
+  <div class="opportunity-copy">
+    <div class="opportunity-title">Open to Job &amp; Internship Opportunities</div>
+    <div class="opportunity-text">I am currently seeking <strong>full-time research roles</strong> and <strong>research internships</strong> in Generative AI and Machine Learning.</div>
+  </div>
+</div>
 
 I am a Ph.D. researcher in **Electrical and Computer Engineering at Purdue University**, advised by [Prof. Kaushik Roy](https://engineering.purdue.edu/NRL/people/kaushik-roy){:target="_blank"}.
 
