@@ -71,6 +71,8 @@ jobs:
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v4
+      - name: Restore current resume PDF 📄
+        run: cat _cv_payload/*.part > assets/pdf/CV.pdf
       - name: Setup Ruby 💎
         uses: ruby/setup-ruby@v1
         with:

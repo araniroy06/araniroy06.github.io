@@ -28,7 +28,7 @@ latest_posts:
 opportunity:
   enabled: true
   text: >-
-    I’m looking for <strong>full-time research opportunities</strong> and <strong>Spring/Summer 2027 internships</strong> in Generative AI / Machine Learning.
+    I’m looking for <strong>full-time job opportunities</strong> and <strong>Spring/Summer 2027 internships</strong> in Generative AI / Machine Learning.
   resume: /assets/pdf/CV.pdf
 ---
 
