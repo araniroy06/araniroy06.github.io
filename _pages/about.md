@@ -24,19 +24,13 @@ announcements:
 
 latest_posts:
   enabled: false
----
 
-<!-- opportunity banner -->
-<div class="opportunity-strip">
-  <div class="opportunity-message">
-    <span class="opportunity-dot" aria-hidden="true"></span>
-    <span>I’m looking for <strong>full-time research opportunities</strong> and <strong>Spring/Summer 2027 internships</strong> in Generative AI / Machine Learning.</span>
-  </div>
-  <a class="opportunity-resume" href="{{ '/assets/pdf/CV.pdf' | relative_url }}" target="_blank" rel="noopener">
-    <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
-    <span>resume</span>
-  </a>
-</div>
+opportunity:
+  enabled: true
+  text: >-
+    I’m looking for <strong>full-time research opportunities</strong> and <strong>Spring/Summer 2027 internships</strong> in Generative AI / Machine Learning.
+  resume: /assets/pdf/CV.pdf
+---
 
 I am a Ph.D. researcher in **Electrical and Computer Engineering at Purdue University**, advised by [Prof. Kaushik Roy](https://engineering.purdue.edu/NRL/people/kaushik-roy){:target="_blank"}.
 

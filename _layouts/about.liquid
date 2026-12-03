@@ -14,6 +14,19 @@ layout: default
     <p class="desc">{{ page.subtitle }}</p>
   </header>
 
+  {% if page.opportunity and page.opportunity.enabled %}
+    <div class="opportunity-strip">
+      <div class="opportunity-message">
+        <span class="opportunity-dot" aria-hidden="true"></span>
+        <span>{{ page.opportunity.text }}</span>
+      </div>
+      <a class="opportunity-resume" href="{{ page.opportunity.resume | relative_url }}" target="_blank" rel="noopener">
+        <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+        <span>resume</span>
+      </a>
+    </div>
+  {% endif %}
+
   <article>
     {% if page.profile %}
       <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
