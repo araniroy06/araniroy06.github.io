@@ -42,10 +42,10 @@ My research spans controllable and geometry-aware generative models, machine unl
 <div class="research-project-grid">
 
 <div class="research-project-card">
-<div class="project-kicker">Feature Unlearning · Diffusion · Under Review</div>
+<div class="project-kicker">Feature Unlearning · Diffusion · arXiv 2026</div>
 <h3>What, Where, and How — Visual Feature Unlearning</h3>
 <p>Characterizing the geometry, transferability, and semantic entanglement of fine-grained visual features across text representations, attention layers, and denoising timesteps, and developing a training-free closed-form framework for selectively removing visual attributes while preserving parent concepts and unrelated features across T2I and T2V architectures.</p>
-<div class="project-status">Under Review</div>
+<a class="project-link" href="https://arxiv.org/abs/2612.02745" target="_blank" rel="noopener">Paper →</a>
 </div>
 
 <div class="research-project-card">
