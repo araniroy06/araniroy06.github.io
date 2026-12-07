@@ -60,6 +60,7 @@ My research spans controllable and geometry-aware generative models, machine unl
 <h3>CURE</h3>
 <p>Fast, training-free concept erasure through closed-form cross-attention weight editing with orthogonal projection and spectral representation geometry.</p>
 <a class="project-link" href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/769736dfbf6a1f64b4d2ab5c82c3d5e2-Abstract-Conference.html" target="_blank" rel="noopener">Paper →</a>
+<a class="project-link project-link-secondary" href="https://github.com/ShristiDasBiswas/CURE-Concept-Unlearning-via-Orthogonal-Representation-Editing-in-Diffusion-Models" target="_blank" rel="noopener">Code →</a>
 </div>
 
 <div class="research-project-card">
