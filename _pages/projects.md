@@ -53,6 +53,7 @@ My research spans controllable and geometry-aware generative models, machine unl
 <h3>HEART</h3>
 <p>Training-free fine-grained subject and attribute control using the intrinsic hyperspherical geometry of text-conditioning representations and Kent-representation traversal.</p>
 <a class="project-link" href="https://arxiv.org/abs/2605.07973" target="_blank" rel="noopener">Paper →</a>
+<a class="project-link project-link-secondary" href="https://github.com/araniroy06/HEART/tree/main" target="_blank" rel="noopener">Code →</a>
 </div>
 
 <div class="research-project-card">
